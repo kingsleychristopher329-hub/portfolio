@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech-Brother</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+     <header class="site-header">
+        <nav>
+             <a class="brand" href="#" aria-label="Tech-Brother home">
+                 <img src="images/logo.jpg" alt="Tech-Brother logo">
+                 <span>Tech-Brother</span>
+             </a>
+             <ul class="nav-links">
+                 <li><a href="#features">Features</a></li>
+                 <li><a href="#about">About Us</a></li>
+                 <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+     <main>
+         <section class="hero">
+             <div class="hero-content">
+                 <p class="eyebrow">Websites for growing local businesses</p>
+                 <h1>I build websites that turn visitors into customers.</h1>
+                 <p class="hero-copy">Get a fast, responsive website starting at <strong>₦200,000</strong>. Clear design, mobile-friendly pages, and a smooth booking process for your business.</p>
+                 <div class="hero-actions">
+                     <a class="button button-primary" href="#booking">Book an appointment</a>
+                     <a class="button button-secondary" href="#features">View services</a>
+                 </div>
+             </div>
+             <div class="hero-image">
+                 <img src="images/hero.png" alt="Web design showcase">
+             </div>
+         </section>
+
+         <section class="features" id="features">
+             <div class="section-heading">
+                 <p class="eyebrow">What you get</p>
+                 <h2>Everything your business needs online</h2>
+             </div>
+             <div class="feature-grid">
+                 <article>
+                     <span>01</span>
+                     <h3>Responsive design</h3>
+                     <p>Your website will look great and work smoothly on phones, tablets, and desktops.</p>
+                 </article>
+                 <article>
+                     <span>02</span>
+                     <h3>Modern experience</h3>
+                     <p>Clean layouts and strong calls to action help customers understand and choose your business.</p>
+                 </article>
+                 <article>
+                     <span>03</span>
+                     <h3>Local business focus</h3>
+                     <p>A professional online presence designed around your goals and the people you serve.</p>
+                 </article>
+             </div>
+         </section>
+
+         <section class="about" id="about">
+             <div class="about-image">
+                 <img src="images/work.png" alt="Website development work">
+             </div>
+             <div class="about-content">
+                 <p class="eyebrow">Built for you</p>
+                 <h2>From idea to a website ready for customers</h2>
+                 <p>I help local businesses establish a credible and accessible online presence with thoughtful design and simple communication.</p>
+             </div>
+         </section>
+
+         <section class="booking" id="booking">
+             <div class="booking-layout">
+                 <div class="booking-intro">
+                     <p class="eyebrow">Let’s talk about your project</p>
+                     <h2>Book a free consultation</h2>
+                     <p>Choose a date and time that works for you. I’ll check availability and confirm your appointment on WhatsApp.</p>
+                 </div>
+                 <form class="booking-form" id="appointment-form">
+                     <div class="form-fields">
+                         <label>
+                             Your name
+                             <input type="text" name="customerName" autocomplete="name" required>
+                         </label>
+                         <label>
+                             Email address
+                             <input type="email" name="customerEmail" autocomplete="email" required>
+                         </label>
+                         <label>
+                             What would you like to discuss?
+                             <select name="service" required>
+                                 <option value="">Select a service</option>
+                                 <option>New business website</option>
+                                 <option>Website redesign</option>
+                                 <option>Website advice</option>
+                                 <option>Other</option>
+                             </select>
+                         </label>
+                         <label>
+                             Preferred date
+                             <input type="date" name="date" id="appointment-date" required>
+                         </label>
+                         <label>
+                             Preferred time
+                             <input type="time" name="time" required>
+                         </label>
+                         <div class="phone-fields">
+                             <label>
+                                 Country code
+                                 <select name="countryCode" autocomplete="tel-country-code">
+                                     <optgroup label="Africa">
+                                         <option value="+213">Algeria (+213)</option>
+                                         <option value="+244">Angola (+244)</option>
+                                         <option value="+229">Benin (+229)</option>
+                                         <option value="+267">Botswana (+267)</option>
+                                         <option value="+226">Burkina Faso (+226)</option>
+                                         <option value="+257">Burundi (+257)</option>
+                                         <option value="+238">Cabo Verde (+238)</option>
+                                         <option value="+237">Cameroon (+237)</option>
+                                         <option value="+236">Central African Republic (+236)</option>
+                                         <option value="+235">Chad (+235)</option>
+                                         <option value="+269">Comoros (+269)</option>
+                                         <option value="+242">Republic of the Congo (+242)</option>
+                                         <option value="+225">Côte d’Ivoire (+225)</option>
+                                         <option value="+243">Democratic Republic of the Congo (+243)</option>
+                                         <option value="+253">Djibouti (+253)</option>
+                                         <option value="+20">Egypt (+20)</option>
+                                         <option value="+240">Equatorial Guinea (+240)</option>
+                                         <option value="+291">Eritrea (+291)</option>
+                                         <option value="+268">Eswatini (+268)</option>
+                                         <option value="+251">Ethiopia (+251)</option>
+                                         <option value="+241">Gabon (+241)</option>
+                                         <option value="+220">Gambia (+220)</option>
+                                         <option value="+233">Ghana (+233)</option>
+                                         <option value="+224">Guinea (+224)</option>
+                                         <option value="+245">Guinea-Bissau (+245)</option>
+                                         <option value="+254">Kenya (+254)</option>
+                                         <option value="+266">Lesotho (+266)</option>
+                                         <option value="+231">Liberia (+231)</option>
+                                         <option value="+218">Libya (+218)</option>
+                                         <option value="+261">Madagascar (+261)</option>
+                                         <option value="+265">Malawi (+265)</option>
+                                         <option value="+223">Mali (+223)</option>
+                                         <option value="+222">Mauritania (+222)</option>
+                                         <option value="+230">Mauritius (+230)</option>
+                                         <option value="+212">Morocco (+212)</option>
+                                         <option value="+258">Mozambique (+258)</option>
+                                         <option value="+264">Namibia (+264)</option>
+                                         <option value="+227">Niger (+227)</option>
+                                         <option value="+234" selected>Nigeria (+234)</option>
+                                         <option value="+250">Rwanda (+250)</option>
+                                         <option value="+239">São Tomé and Príncipe (+239)</option>
+                                         <option value="+221">Senegal (+221)</option>
+                                         <option value="+248">Seychelles (+248)</option>
+                                         <option value="+232">Sierra Leone (+232)</option>
+                                         <option value="+252">Somalia (+252)</option>
+                                         <option value="+27">South Africa (+27)</option>
+                                         <option value="+211">South Sudan (+211)</option>
+                                         <option value="+249">Sudan (+249)</option>
+                                         <option value="+255">Tanzania (+255)</option>
+                                         <option value="+228">Togo (+228)</option>
+                                         <option value="+216">Tunisia (+216)</option>
+                                         <option value="+256">Uganda (+256)</option>
+                                         <option value="+260">Zambia (+260)</option>
+                                         <option value="+263">Zimbabwe (+263)</option>
+                                     </optgroup>
+                                     <optgroup label="Europe">
+                                         <option value="+44">United Kingdom (+44)</option>
+                                         <option value="+353">Ireland (+353)</option>
+                                         <option value="+33">France (+33)</option>
+                                         <option value="+49">Germany (+49)</option>
+                                         <option value="+39">Italy (+39)</option>
+                                         <option value="+34">Spain (+34)</option>
+                                         <option value="+351">Portugal (+351)</option>
+                                         <option value="+31">Netherlands (+31)</option>
+                                         <option value="+32">Belgium (+32)</option>
+                                         <option value="+41">Switzerland (+41)</option>
+                                         <option value="+46">Sweden (+46)</option>
+                                         <option value="+47">Norway (+47)</option>
+                                         <option value="+45">Denmark (+45)</option>
+                                         <option value="+358">Finland (+358)</option>
+                                         <option value="+48">Poland (+48)</option>
+                                         <option value="+30">Greece (+30)</option>
+                                         <option value="+90">Türkiye (+90)</option>
+                                         <option value="+7">Russia (+7)</option>
+                                     </optgroup>
+                                     <optgroup label="Asia and the Middle East">
+                                         <option value="+91">India (+91)</option>
+                                         <option value="+92">Pakistan (+92)</option>
+                                         <option value="+880">Bangladesh (+880)</option>
+                                         <option value="+94">Sri Lanka (+94)</option>
+                                         <option value="+86">China (+86)</option>
+                                         <option value="+852">Hong Kong (+852)</option>
+                                         <option value="+81">Japan (+81)</option>
+                                         <option value="+82">South Korea (+82)</option>
+                                         <option value="+65">Singapore (+65)</option>
+                                         <option value="+60">Malaysia (+60)</option>
+                                         <option value="+62">Indonesia (+62)</option>
+                                         <option value="+66">Thailand (+66)</option>
+                                         <option value="+63">Philippines (+63)</option>
+                                         <option value="+84">Vietnam (+84)</option>
+                                         <option value="+971">United Arab Emirates (+971)</option>
+                                         <option value="+966">Saudi Arabia (+966)</option>
+                                         <option value="+972">Israel (+972)</option>
+                                     </optgroup>
+                                     <optgroup label="Americas">
+                                         <option value="+1">United States or Canada (+1)</option>
+                                         <option value="+52">Mexico (+52)</option>
+                                         <option value="+55">Brazil (+55)</option>
+                                         <option value="+54">Argentina (+54)</option>
+                                         <option value="+57">Colombia (+57)</option>
+                                         <option value="+56">Chile (+56)</option>
+                                         <option value="+51">Peru (+51)</option>
+                                     </optgroup>
+                                     <optgroup label="Oceania">
+                                         <option value="+61">Australia (+61)</option>
+                                         <option value="+64">New Zealand (+64)</option>
+                                     </optgroup>
+                                     <option value="other">Other (enter country code)</option>
+                                 </select>
+                             </label>
+                             <label class="custom-country-code" id="custom-country-code-field" hidden>
+                                 Enter country code (e.g. +358)
+                                 <input type="tel" name="customCountryCode" pattern="\+[1-9][0-9]{0,2}" placeholder="+358" autocomplete="tel-country-code">
+                             </label>
+                             <label>
+                                 Phone number (optional, without country code)
+                                 <input type="tel" name="customerPhone" autocomplete="tel-national" placeholder="Enter your number">
+                             </label>
+                         </div>
+                     </div>
+                     <label class="details-label">
+                         A few details about your project (optional)
+                         <textarea name="projectDetails" rows="3"></textarea>
+                     </label>
+                     <button class="button button-primary" type="submit">Request appointment on WhatsApp</button>
+                     <p class="booking-note">Your appointment is confirmed after we agree on a time in WhatsApp.</p>
+                 </form>
+             </div>
+         </section>
+     </main>
+
+     <footer id="contact">
+         <div>
+             <p class="eyebrow">Ready to get started?</p>
+             <h2>Let us build your next website.</h2>
+             <div class="footer-contacts">
+                 <a href="https://wa.me/2349124090761" target="_blank" rel="noopener noreferrer">WhatsApp: +234 912 409 0761</a>
+                 <a href="mailto:kingsleyakpan107@gmail.com">Email: kingsleyakpan107@gmail.com</a>
+             </div>
+         </div>
+         <a class="button button-primary" href="mailto:kingsleyakpan107@gmail.com">Email me</a>
+     </footer>
+    <script src="ap.js" defer></script>
+</body>
+</html>
